@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【最新】バンドルカード友達招待キャンペーン！限定招待コードでお得に始めよう</title>
+  <meta name="description" content="審査なし・年会費無料で誰でも作れるVisaプリペイドカード「バンドルカード」。招待コードを入力してアプリをダウンロードすると限定特典がもらえます！">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            vandle: {
+              blue: '#00A3E0',
+              darkBlue: '#007AA8',
+              accent: '#FFD700',
+              bgLight: '#F0F8FF'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @keyframes pulse-subtle {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+    .animate-pulse-subtle {
+      animation: pulse-subtle 3s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased selection:bg-vandle-blue selection:text-white">
+
+  <!-- ヘッダー -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-100">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-lg bg-vandle-blue flex items-center justify-center text-white font-bold text-xl shadow">
+          V
+        </div>
+        <span class="font-bold text-lg tracking-tight text-gray-900">バンドルカード 招待特設サイト</span>
+      </div>
+      <a href="https://apps.apple.com/app/id1113352415" target="_blank" rel="noopener noreferrer" class="bg-vandle-blue hover:bg-vandle-darkBlue text-white text-sm font-bold px-4 py-2 rounded-full transition shadow-sm hover:shadow flex items-center gap-1.5">
+        <i class="fab fa-apple text-base"></i>
+        <span>アプリ入手</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section class="relative bg-gradient-to-b from-vandle-bgLight via-white to-gray-50 pt-8 pb-12 overflow-hidden">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <span class="inline-block bg-sky-100 text-vandle-darkBlue text-xs font-bold px-3 py-1 rounded-full mb-3 shadow-inner">
+        🎉 友達招待限定キャンペーン開催中
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight mb-3">
+        1分でつくれてすぐ使える！<br>
+        <span class="text-vandle-blue">バンドルカード</span>を始めよう
+      </h1>
+      <p class="text-gray-600 text-sm sm:text-base max-w-lg mx-auto mb-6">
+        クレジットカードがなくてもネットショッピングや推し活で使えるVisaプリペイドカード。登録時に招待コード入力でお得な特典をゲット！
+      </p>
+
+      <!-- カード風ビジュアルデザイン -->
+      <div class="relative w-full max-w-sm mx-auto mb-8 animate-pulse-subtle">
+        <div class="bg-gradient-to-tr from-vandle-darkBlue to-vandle-blue text-white rounded-2xl p-6 shadow-xl relative overflow-hidden text-left border border-white/20">
+          <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-white/10 rounded-full blur-2xl pointer-events-none"></div>
+          <div class="flex justify-between items-start mb-8">
+            <span class="font-bold tracking-widest text-sm opacity-80">VANDLE CARD</span>
+            <i class="fas fa-wifi text-lg opacity-80"></i>
+          </div>
+          <div class="font-mono text-xl tracking-widest mb-6">•••• •••• •••• VISA</div>
+          <div class="flex justify-between items-end text-xs">
+            <div>
+              <div class="opacity-70 text-[10px]">発行手数料</div>
+              <div class="font-bold text-sm">¥0（バーチャル）</div>
+            </div>
+            <div class="font-bold text-lg tracking-wider">VISA</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 招待コード表示エリア -->
+      <div class="bg-white border-2 border-vandle-blue/30 rounded-2xl p-5 shadow-lg max-w-md mx-auto relative">
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-vandle-blue text-white text-xs font-bold px-3 py-0.5 rounded-full shadow">
+          特典が適用される招待コード
+        </div>
+        
+        <div class="mt-2 mb-3">
+          <div class="flex items-center justify-center gap-2 bg-gray-50 border border-gray-200 rounded-xl p-3">
+            <span id="code-text" class="font-mono font-black text-2xl sm:text-3xl tracking-wider text-gray-900">INVITE2026</span>
+          </div>
+        </div>
+
+        <button onclick="copyCode()" class="w-full bg-vandle-blue hover:bg-vandle-darkBlue active:scale-[0.98] text-white font-bold py-3.5 px-6 rounded-xl shadow-md transition-all flex items-center justify-center gap-2 text-base">
+          <i class="far fa-copy text-lg"></i>
+          <span>招待コードをコピーする</span>
+        </button>
+
+        <div class="mt-3 flex justify-between items-center text-xs text-gray-500">
+          <span>※アプリ登録時に入力してください</span>
+          <button onclick="toggleCustomizeModal()" class="text-vandle-darkBlue underline hover:text-vandle-blue transition">
+            自分のコードに変更する
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- アプリダウンロード誘導 -->
+  <section class="py-6 bg-gray-900 text-white">
+    <div class="max-w-3xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <h2 class="font-bold text-lg">まずはApp Storeからアプリをインストール！</h2>
+        <p class="text-xs text-gray-400">アプリを起動して会員登録時にコードを貼り付けます。</p>
+      </div>
+      <a href="https://apps.apple.com/app/id1113352415" target="_blank" rel="noopener noreferrer" class="bg-white text-gray-900 hover:bg-gray-100 font-bold px-6 py-3 rounded-xl transition flex items-center gap-2 shrink-0 shadow">
+        <i class="fab fa-apple text-2xl"></i>
+        <div class="text-left leading-tight">
+          <div class="text-[10px] text-gray-500">Download on the</div>
+          <div class="text-sm font-bold">App Store</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- バンドルカードの魅力 -->
+  <section class="py-12 bg-white">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-2xl font-bold text-center mb-8 text-gray-900">
+        バンドルカードが選ばれる理由
+      </h2>
+
+      <div class="grid sm:grid-cols-3 gap-6">
+        <div class="bg-gray-50 p-5 rounded-2xl border border-gray-100 text-center">
+          <div class="w-12 h-12 bg-sky-100 text-vandle-blue rounded-xl flex items-center justify-center mx-auto mb-3 text-xl">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3 class="font-bold text-base mb-1">審査なしで1分発行</h3>
+          <p class="text-xs text-gray-600">年齢制限なし・身分証の事前提示なしで、誰でもすぐに使えます。</p>
+        </div>
+
+        <div class="bg-gray-50 p-5 rounded-2xl border border-gray-100 text-center">
+          <div class="w-12 h-12 bg-sky-100 text-vandle-blue rounded-xl flex items-center justify-center mx-auto mb-3 text-xl">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <h3 class="font-bold text-base mb-1">ネット決済にすぐ使える</h3>
+          <p class="text-xs text-gray-600">Amazon、メルカリ、Games、推し活グッズなど幅広く利用可能！</p>
+        </div>
+
+        <div class="bg-gray-50 p-5 rounded-2xl border border-gray-100 text-center">
+          <div class="w-12 h-12 bg-sky-100 text-vandle-blue rounded-xl flex items-center justify-center mx-auto mb-3 text-xl">
+            <i class="fas fa-hand-holding-usd"></i>
+          </div>
+          <h3 class="font-bold text-base mb-1">豊富なチャージ方法</h3>
+          <p class="text-xs text-gray-600">コンビニ、セブン銀行ATM、あと払い（ポチっとチャージ）にも対応。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 特典適用までの3ステップ -->
+  <section class="py-12 bg-vandle-bgLight/50">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-2xl font-bold text-center mb-2 text-gray-900">簡単3ステップで特典ゲット</h2>
+      <p class="text-xs text-center text-gray-500 mb-8">登録途中でコードの入力を忘れないようご注意ください</p>
+
+      <div class="space-y-4">
+        <!-- Step 1 -->
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+          <div class="bg-vandle-blue text-white w-8 h-8 rounded-full flex items-center justify-center font-bold shrink-0">1</div>
+          <div class="flex-1">
+            <h3 class="font-bold text-base text-gray-900 mb-1">アプリをダウンロード</h3>
+            <p class="text-xs text-gray-600 mb-2">App Storeから「バンドルカード」アプリを無料ダウンロードします。</p>
+            <a href="https://apps.apple.com/app/id1113352415" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-vandle-blue hover:underline">
+              App Storeで開く <i class="fas fa-chevron-right ml-1 text-[10px]"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+          <div class="bg-vandle-blue text-white w-8 h-8 rounded-full flex items-center justify-center font-bold shrink-0">2</div>
+          <div>
+            <h3 class="font-bold text-base text-gray-900 mb-1">新規登録＆招待コード入力</h3>
+            <p class="text-xs text-gray-600">
+              電話番号を入力してアカウントを作成する際、招待コード欄に「<span class="font-mono font-bold text-vandle-darkBlue cursor-pointer" onclick="copyCode()"><span class="code-display">INVITE2026</span></span>」を入力・貼り付けします。
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+          <div class="bg-vandle-blue text-white w-8 h-8 rounded-full flex items-center justify-center font-bold shrink-0">3</div>
+          <div>
+            <h3 class="font-bold text-base text-gray-900 mb-1">チャージして利用開始！</h3>
+            <p class="text-xs text-gray-600">登録完了後、お好きな方法でチャージ（入金）すればすぐにオンライン決済が使えます。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 招待シミュレーター -->
+  <section class="py-12 bg-white">
+    <div class="max-w-xl mx-auto px-4">
+      <div class="bg-gradient-to-br from-gray-900 to-gray-800 text-white rounded-2xl p-6 shadow-xl">
+        <h2 class="text-xl font-bold text-center mb-1">友達招待シミュレーター</h2>
+        <p class="text-xs text-center text-gray-400 mb-6">登録後はあなたの招待コードで友達を招待できます！</p>
+
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between text-xs mb-2">
+              <span class="text-gray-300">招待する人数:</span>
+              <span id="invite-count" class="font-bold text-vandle-accent text-sm">3 人</span>
+            </div>
+            <input type="range" id="invite-range" min="1" max="10" value="3" oninput="updateSimulator(this.value)" class="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer accent-vandle-blue">
+          </div>
+
+          <div class="border-t border-gray-700 pt-4 flex justify-between items-center">
+            <span class="text-xs text-gray-300">獲得想定ボーナス:</span>
+            <span id="reward-amount" class="text-2xl font-black text-vandle-accent">¥600 相当</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問（FAQ） -->
+  <section class="py-12 bg-gray-50">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-2xl font-bold text-center mb-8 text-gray-900">よくある質問</h2>
+
+      <div class="space-y-3">
+        <details class="bg-white rounded-xl shadow-sm border border-gray-200/80 p-4 group">
+          <summary class="font-bold text-sm cursor-pointer list-none flex justify-between items-center text-gray-900">
+            <span>クレジットカードのような審査や年齢制限はありますか？</span>
+            <span class="text-vandle-blue transition group-open:rotate-180"><i class="fas fa-chevron-down"></i></span>
+          </summary>
+          <p class="mt-3 text-xs text-gray-600 leading-relaxed">
+            いいえ、ありません。事前審査なしでどなたでもすぐに発行できます。未成年の方でも親権者の同意があればご利用いただけます。
+          </p>
+        </details>
+
+        <details class="bg-white rounded-xl shadow-sm border border-gray-200/80 p-4 group">
+          <summary class="font-bold text-sm cursor-pointer list-none flex justify-between items-center text-gray-900">
+            <span>年会費や発行手数料はかかりますか？</span>
+            <span class="text-vandle-blue transition group-open:rotate-180"><i class="fas fa-chevron-down"></i></span>
+          </summary>
+          <p class="mt-3 text-xs text-gray-600 leading-relaxed">
+            ネット決済専用の「バーチャルカード」は発行手数料・年会費ともに完全無料です。街の実店舗で使えるリアルカードを発行する場合のみ、所定の手数料がかかります。
+          </p>
+        </details>
+
+        <details class="bg-white rounded-xl shadow-sm border border-gray-200/80 p-4 group">
+          <summary class="font-bold text-sm cursor-pointer list-none flex justify-between items-center text-gray-900">
+            <span>招待コードの入力タイミングはどこですか？</span>
+            <span class="text-vandle-blue transition group-open:rotate-180"><i class="fas fa-chevron-down"></i></span>
+          </summary>
+          <p class="mt-3 text-xs text-gray-600 leading-relaxed">
+            アプリの初回起動後、会員登録画面（電話番号認証・ユーザー情報入力画面）内に「招待コード」を入力する項目が表示されます。
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 固定フッターコンバージョンバー -->
+  <div class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-gray-200 p-3 z-30 shadow-lg">
+    <div class="max-w-3xl mx-auto flex items-center justify-between gap-3">
+      <div class="hidden sm:block">
+        <div class="text-[10px] text-gray-500">コードをコピーしてアプリへ</div>
+        <div class="font-mono font-bold text-sm text-vandle-darkBlue">コード: <span class="code-display">INVITE2026</span></div>
+      </div>
+      <div class="flex items-center gap-2 w-full sm:w-auto">
+        <button onclick="copyCode()" class="flex-1 sm:flex-none bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold py-2.5 px-4 rounded-xl text-xs transition border border-gray-300 flex items-center justify-center gap-1">
+          <i class="far fa-copy"></i>
+          <span>コードコピー</span>
+        </button>
+        <a href="https://apps.apple.com/app/id1113352415" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none bg-vandle-blue hover:bg-vandle-darkBlue text-white font-bold py-2.5 px-5 rounded-xl text-xs transition shadow flex items-center justify-center gap-1.5">
+          <i class="fab fa-apple text-sm"></i>
+          <span>App Storeで入手</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- コピー完了トースト通知 -->
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 bg-gray-900/90 text-white text-xs font-bold py-2.5 px-5 rounded-full shadow-2xl transition-all duration-300 opacity-0 pointer-events-none z-50 flex items-center gap-2">
+    <i class="fas fa-check-circle text-green-400"></i>
+    <span>招待コードをコピーしました！</span>
+  </div>
+
+  <!-- コードカスタマイズ用モーダル -->
+  <div id="customize-modal" class="fixed inset-0 bg-black/50 z-50 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl p-6 max-w-sm w-full shadow-2xl">
+      <h3 class="font-bold text-base mb-2 text-gray-900">自分の招待コードを入力</h3>
+      <p class="text-xs text-gray-500 mb-4">このページ上に表示する招待コードをご自身のものに変更できます（友達にシェアする際に便利です）。</p>
+      <input type="text" id="custom-code-input" placeholder="例: abc1234" class="w-full border border-gray-300 rounded-xl px-3 py-2 text-sm font-mono uppercase mb-4 focus:outline-none focus:ring-2 focus:ring-vandle-blue">
+      <div class="flex gap-2">
+        <button onclick="toggleCustomizeModal()" class="flex-1 bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold py-2 rounded-xl text-xs">キャンセル</button>
+        <button onclick="applyCustomCode()" class="flex-1 bg-vandle-blue hover:bg-vandle-darkBlue text-white font-bold py-2 rounded-xl text-xs">変更を適用</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-gray-100 border-t border-gray-200 py-8 pb-20 text-center text-xs text-gray-500">
+    <div class="max-w-3xl mx-auto px-4">
+      <p class="mb-2">※本サイトはバンドルカードの友達招待コード共有用の非公式ファンサイト・紹介ページです。</p>
+      <p>© 2026 Bandle Card Fan Promo Site. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    let currentCode = 'INVITE2026';
+
+    function copyCode() {
+      navigator.clipboard.writeText(currentCode).then(() => {
+        showToast('招待コードをコピーしました！');
+      }).catch(err => {
+        // フォールバック処理
+        const textarea = document.createElement('textarea');
+        textarea.value = currentCode;
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+        showToast('招待コードをコピーしました！');
+      });
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.querySelector('span').textContent = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 2500);
+    }
+
+    function toggleCustomizeModal() {
+      const modal = document.getElementById('customize-modal');
+      modal.classList.toggle('hidden');
+    }
+
+    function applyCustomCode() {
+      const input = document.getElementById('custom-code-input');
+      const val = input.value.trim().toUpperCase();
+      if (val) {
+        currentCode = val;
+        document.getElementById('code-text').textContent = val;
+        document.querySelectorAll('.code-display').forEach(el => el.textContent = val);
+        toggleCustomizeModal();
+        showToast('コードを変更しました');
+      }
+    }
+
+    function updateSimulator(count) {
+      document.getElementById('invite-count').textContent = `${count} 人`;
+      const rewardPerPerson = 200; // 例: 1人あたり200円相当
+      document.getElementById('reward-amount').textContent = `¥${(count * rewardPerPerson).toLocaleString()} 相当`;
+    }
+  </script>
+</body>
+</html>
