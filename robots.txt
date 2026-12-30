@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://k163kasa-crypto.github.io/bundle-card-promo/sitemap.xml
